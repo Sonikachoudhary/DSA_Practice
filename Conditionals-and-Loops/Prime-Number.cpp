@@ -3,7 +3,7 @@ using namespace std;
 
 int main() {
     int n;
-    cout << "Enter an integer: ";
+    cout << "Enter an Integer: ";
     cin >> n;
 
     bool isPrime = n >= 2;
