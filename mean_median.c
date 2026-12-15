@@ -5,7 +5,7 @@ int main() {
     int arr[100];
     float sum = 0, mean, median;
 
-    printf("Enter number of elements: ");
+    printf("Enter number of Elements: ");
     scanf("%d", &n);
 
     printf("Enter elements:\n");
