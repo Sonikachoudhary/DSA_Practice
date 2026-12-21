@@ -14,9 +14,9 @@ int main() {
     }
 
     if (isPrime) {
-        cout << n << " is prime.\n";
+        cout << n << " is Prime.\n";
     } else {
-        cout << n << " is not prime.\n";
+        cout << n << " is not Prime.\n";
     }
     return 0;
 }
